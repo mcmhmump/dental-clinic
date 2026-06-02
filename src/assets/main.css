@@ -1,1 +1,43 @@
 @import "tailwindcss";
+@layer base{
+    @font-face {
+    font-family: 'Gilroy';
+    src: url('../fonts/Gilroy-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+    }
+    @font-face {
+        font-family: 'Gilroy';
+        src: url('../fonts/Gilroy-Regular.woff2') format('woff2');
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+    }
+    @theme {
+      --color-white: #FFFFFF;
+      --color-light-blue: #E9F0F8;
+      --color-dark-blue: #062754;
+      --color-blue: #2365A2;
+      --color-sky-blue: #7FADDF;
+      --color-light-grey: #D9D9D9;
+      --font-sans: 'Gilroy', sans-serif;
+    }
+}
+@layer components {
+  .bg-picture {
+    background-image: url('../images/background.png');
+    @apply bg-cover bg-top bg-no-repeat;
+  }
+  .team-carousel .owl-stage {
+    display: flex;
+  }
+
+  .team-carousel .owl-item {
+    display: flex;
+  }
+
+  .team-carousel .item {
+    width: 100%;
+  }
+}

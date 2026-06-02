@@ -1,9 +1,21 @@
 <script setup>
-
+import Banner from './components/Banner.vue';
+import AboutUs from './components/AboutUs.vue';
+import Services from './components/Services.vue';
+import Command from './components/Command.vue';
+import Licension from './components/Licension.vue';
+import Clients from './components/Clients.vue';
+import Contact from './components/Contact.vue';
+import Footer from './components/Footer.vue';
 </script>
 
 <template>
-  <div class="min-h-screen flex items-center justify-center bg-gray-100">
-    <h1 class="text-3xl font-bold text-blue-600">Tailwind работает</h1>
-  </div>
+  <Banner />
+  <AboutUs />
+  <Services />
+  <Command />
+  <Licension />
+  <Clients />
+  <Contact />
+  <Footer />
 </template>
